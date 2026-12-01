@@ -1,0 +1,8 @@
+torch
+torchvision
+keras>=3
+tensorflow
+matplotlib
+numpy
+tensorboard
+jupyter

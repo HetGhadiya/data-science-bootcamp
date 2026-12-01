@@ -1,0 +1,14 @@
+numpy
+pandas
+matplotlib
+scikit-learn
+joblib
+nltk
+spacy
+gensim
+sentence-transformers
+datasets
+transformers
+torch
+faiss-cpu
+jupyter

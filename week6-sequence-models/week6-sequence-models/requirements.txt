@@ -1,0 +1,9 @@
+torch
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+jupyter
+# optional (SARIMA stretch task)
+statsmodels
